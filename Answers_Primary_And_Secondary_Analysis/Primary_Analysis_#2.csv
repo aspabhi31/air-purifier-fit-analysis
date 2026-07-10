@@ -1,0 +1,21 @@
+state,prominent_pollutants,avg_aqi,category
+Andhra Pradesh,"PM10,NO2,PM2.5,O3",132.0,Top 2
+Andhra Pradesh,PM2.5,106.62,Top 2
+Andhra Pradesh,SO2,37.36,Bottom 2
+Andhra Pradesh,"PM10,NO2,O3",34.0,Bottom 2
+Karnataka,"PM2.5,CO,O3",111.5,Top 2
+Karnataka,"O3,PM2.5,PM10",95.09,Top 2
+Karnataka,"CO,NO2",41.4,Bottom 2
+Karnataka,"SO2,O3",28.0,Bottom 2
+Kerala,NH3,94.3,Top 2
+Kerala,PM2.5,88.33,Top 2
+Kerala,"PM10,O3",28.44,Bottom 2
+Kerala,"CO,O3",27.5,Bottom 2
+Tamil Nadu,NO2,111.76,Top 2
+Tamil Nadu,PM2.5,90.5,Top 2
+Tamil Nadu,"PM2.5,CO,NO2",47.0,Bottom 2
+Tamil Nadu,"CO,SO2",45.53,Bottom 2
+Telangana,PM2.5,114.23,Top 2
+Telangana,"PM2.5,O3",96.97,Top 2
+Telangana,"PM2.5,CO,NO2",51.75,Bottom 2
+Telangana,"CO,NO2",49.0,Bottom 2

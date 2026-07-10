@@ -1,0 +1,11 @@
+{
+    "duckdb.databases": [
+        {
+            "alias": "survey",
+            "type": "file",
+            "path": "c:\\Users\\DELL\\data-analytics-projects\\air-purifier-fit-analysis\\database\\survey.db",
+            "attached": true
+        }
+    ],
+    "duckdb.defaultDatabase": "survey"
+}

@@ -1,0 +1,9 @@
+area,weekday_avg_aqi,weekend_avg_aqi,improvement,weekend_effect
+Delhi,202.44,193.37,9.07,Improved
+Chennai,71.36,67.63,3.73,Improved
+Pune,100.23,99.73,0.5,Improved
+Kolkata,90.92,91.33,-0.41,Not Improved
+Bengaluru,72.19,72.62,-0.42,Not Improved
+Hyderabad,78.56,79.48,-0.92,Not Improved
+Mumbai,89.52,92.53,-3.01,Not Improved
+Ahmedabad,110.05,113.27,-3.22,Not Improved

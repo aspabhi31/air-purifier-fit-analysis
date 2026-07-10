@@ -1,0 +1,64 @@
+state,disease_illness_name,total_cases,avg_aqi
+Andaman and Nicobar Islands,Acute Diarrheal Disease,117,60.52
+Andaman and Nicobar Islands,Fever with Rash,8,60.52
+Andhra Pradesh,Acute Diarrheal Disease,3204,77.49
+Andhra Pradesh,Cholera,1081,77.49
+Arunachal Pradesh,Acute Diarrheal Disease,290,54.03
+Arunachal Pradesh,Shigellosis,145,54.03
+Assam,Acute Diarrheal Disease,2774,112.52
+Assam,Food Poisoning,1745,112.52
+Bihar,Acute Diarrheal Disease,1367,153.76
+Bihar,Dengue,830,153.76
+Chandigarh,Cholera,16,138.89
+Chhattisgarh,Acute Diarrheal Disease,8908,78.44
+Chhattisgarh,Cholera,745,78.44
+Delhi,Dengue,40,203.03
+Delhi,Measles,2,203.03
+Gujarat,Acute Diarrheal Disease,5063,108.38
+Gujarat,Food Poisoning,3090,108.38
+Haryana,Cholera,972,136.6
+Haryana,Acute Diarrheal Disease,721,136.6
+Himachal Pradesh,Acute Diarrheal Disease,2200,160.48
+Himachal Pradesh,Hepatitis A,559,160.48
+Jammu and Kashmir,Dengue,1474,72.06
+Jammu and Kashmir,Hepatitis A,1116,72.06
+Jharkhand,Malaria,5890,161.34
+Jharkhand,Acute Diarrheal Disease,1649,161.34
+Karnataka,Acute Diarrheal Disease,7333,62.16
+Karnataka,Cholera,4095,62.16
+Kerala,Food Poisoning,9824,68.23
+Kerala,Acute Diarrheal Disease,5266,68.23
+Madhya Pradesh,Acute Diarrheal Disease,6520,105.92
+Madhya Pradesh,Dengue,2212,105.92
+Maharashtra,Acute Diarrheal Disease,7349,101.24
+Maharashtra,Food Poisoning,4243,101.24
+Manipur,Dengue,3072,103.56
+Manipur,Food Poisoning,147,103.56
+Meghalaya,Measles,586,63.3
+Meghalaya,Acute Diarrheal Disease,301,63.3
+Mizoram,Food Poisoning,387,46.15
+Mizoram,Scrub Typhus,314,46.15
+Nagaland,Dengue,1244,80.04
+Nagaland,Acute Diarrheal Disease,72,80.04
+Odisha,Acute Diarrheal Disease,5722,122.41
+Odisha,Cholera,3504,122.41
+Puducherry,Acute Diarrheal Disease,80,56.7
+Puducherry,Dengue,72,56.7
+Punjab,Acute Diarrheal Disease,1193,116.25
+Punjab,Cholera,715,116.25
+Rajasthan,Acute Diarrheal Disease,1491,126.34
+Rajasthan,Dengue,836,126.34
+Sikkim,Jaundice,136,53.99
+Sikkim,Typhoid,111,53.99
+Tamil Nadu,Acute Diarrheal Disease,2885,66.9
+Tamil Nadu,Mumps,1403,66.9
+Telangana,Acute Diarrheal Disease,1039,79.48
+Telangana,Food Poisoning,321,79.48
+Tripura,Acute Diarrheal Disease,399,131.1
+Tripura,Dengue,259,131.1
+Uttar Pradesh,Acute Diarrheal Disease,4341,122.26
+Uttar Pradesh,Food Poisoning,2290,122.26
+Uttarakhand,Dengue,1167,86.37
+Uttarakhand,Acute Diarrheal Disease,696,86.37
+West Bengal,Acute Diarrheal Disease,3302,113.63
+West Bengal,Food Poisoning,2479,113.63
