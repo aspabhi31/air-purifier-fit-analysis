@@ -1,3 +1,6 @@
+-- Primary Analysis
+-- 7. List the top 5 states with high EV adoption and analyse if their average AQI is significantly better compared to states with
+-- lower EV adoption
 WITH ev_adoption AS (
     SELECT
         state,

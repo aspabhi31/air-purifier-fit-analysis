@@ -1,3 +1,6 @@
+-- Primary Analysis
+-- 1. List the top 5 and bottom 5 areas with highest average AQI. (Consider areas which contains data from last 6 months: 
+-- December 2024 to May 2025)
 WITH avg_aqi AS (
     SELECT area, AVG(aqi_value) AS avg_aqi
     FROM aqibydayandstate

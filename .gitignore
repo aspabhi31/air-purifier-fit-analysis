@@ -1,1 +1,11 @@
+# SQLite
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Database folder
+database/
+
 data/

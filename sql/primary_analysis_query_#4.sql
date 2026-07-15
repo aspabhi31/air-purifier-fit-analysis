@@ -1,3 +1,5 @@
+-- Primary Analysis
+-- 4. Which months consistently show the worst air quality across Indian states — (Consider top 10 states with high distinct areas)
 WITH top_states AS (
     SELECT
         state

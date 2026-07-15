@@ -15,3 +15,7 @@ FROM read_csv_auto("C:\Users\DELL\data-analytics-projects\air-purifier-fit-analy
 CREATE TABLE populationprojection AS
 SELECT *
 FROM read_xlsx("C:\Users\DELL\data-analytics-projects\air-purifier-fit-analysis\data\population-projection-of-india-state-and-gender-wise-yearly-projected-urban-population-2011-2036.xlsx");
+
+CREATE TABLE citypopulation2024 AS
+SELECT *
+FROM read_csv_auto("C:\Users\DELL\data-analytics-projects\air-purifier-fit-analysis\data\india_census_2024.csv");

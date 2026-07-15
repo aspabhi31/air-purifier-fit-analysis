@@ -1,3 +1,6 @@
+-- Primary Analysis
+-- 5. For the city of Bengaluru, how many days fell under each air quality category (e.g., Good, Moderate, Poor, etc.) between March 
+-- and May 2025?
 SELECT
     air_quality_status,
     COUNT(*) AS total_days

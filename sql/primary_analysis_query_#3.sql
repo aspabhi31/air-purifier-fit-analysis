@@ -1,3 +1,6 @@
+-- Primary Analysis
+-- 3. Does AQI improve on weekends vs weekdays in Indian metro cities (Delhi, Mumbai, Chennai, Kolkata, Bengaluru, Hyderabad, 
+-- Ahmedabad, Pune)? (Consider data from last 1 year)
 WITH metro_aqi AS (
     SELECT
         area,

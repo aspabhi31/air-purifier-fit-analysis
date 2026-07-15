@@ -1,3 +1,6 @@
+-- Primary Analysis
+-- 6. List the top two most reported disease illnesses in each state over the past three years, along with the corresponding 
+-- average Air Quality Index (AQI) for that period. 
 WITH latest_date AS (
     SELECT MAX(date) AS max_date
     FROM aqibydayandstate

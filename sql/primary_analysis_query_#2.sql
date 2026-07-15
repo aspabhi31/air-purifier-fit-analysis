@@ -1,3 +1,5 @@
+-- Primary Analysis
+-- 2. List out top 2 and bottom 2 prominent pollutants for each state of southern India. (Consider data post covid: 2022 onwards)
 WITH pollutant_avg AS (
     SELECT state, prominent_pollutants, ROUND(AVG(aqi_value), 2) AS avg_aqi
     FROM aqibydayandstate
