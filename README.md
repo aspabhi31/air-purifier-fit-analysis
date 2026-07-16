@@ -124,7 +124,9 @@ git clone https://github.com/yourusername/Air-Purifier-Fit-Analysis.git
 
 ## Dashboard Preview
 
-
+![Dashboard](powerbi/visualization_1.png)
+![Dashboard](powerbi/visualization_2.png)
+![Dashboard](powerbi/visualization_3.png)
 
 ## Skills Demonstrated
 
